@@ -1,0 +1,46 @@
+{
+  "labelRules": [
+    {
+      "name": "documentation",
+      "patterns": {
+        "files": ["docs/", "README.md"],
+        "branches": ["docs/", "doc-"],
+        "titleKeywords": ["docs", "documentation"]
+      }
+    },
+    {
+      "name": "bug",
+      "patterns": {
+        "branches": ["fix/"],
+        "titleKeywords": ["fix", "bug"]
+      }
+    },
+    {
+      "name": "feature",
+      "patterns": {
+        "branches": ["feature/", "feat/"],
+        "titleKeywords": ["feature", "feat"]
+      }
+    },
+    {
+      "name": "chore",
+      "patterns": {
+        "branches": ["chore/"],
+        "titleKeywords": ["chore"]
+      }
+    }
+  ],
+  "requiredFiles": ["README.md", "LICENSE", ".gitignore", "CONTRIBUTING.md"],
+  "requiredFolders": ["src", "tests"],
+  "conventionalCommitTypes": [
+    "feat",
+    "fix",
+    "docs",
+    "style",
+    "refactor",
+    "test",
+    "chore",
+    "perf"
+  ],
+  "generateReadme": true
+}

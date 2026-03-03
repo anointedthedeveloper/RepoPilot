@@ -1,0 +1,17 @@
+name: RepoPilot
+description: Intelligent GitHub workflow automation
+author: Anointedthedeveloper
+
+branding:
+  icon: zap
+  color: blue
+
+inputs:
+  config-path:
+    description: Path to repopilot.config.json
+    required: false
+    default: repopilot.config.json
+
+runs:
+  using: node20
+  main: dist/index.js
